@@ -422,82 +422,82 @@ uploadcareFeature.init({
 ## uploadcare.scss
 
 
-.uploadcare--widget__button_type_open {
-    background: #3a3a3a;
-    color: #fff;
-    text-transform: uppercase;
-    border-radius: 0;
-    padding-left: 5px;
-    padding-right: 5px;
-    white-space: normal;
-    margin-top: 0;
-    margin-bottom: 10px;
-    min-height: 44px;
-    padding: 10px 18px;
-  	font-family: var(--font-stack-header);
-    font-style: var(--font-style-header);
-    font-weight: var(--font-weight-header);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    white-space: normal;
-    font-size: calc(((var(--font-size-base) - 2) / (var(--font-size-base))) * 1em);
-    cursor: pointer;
-  	&:hover {
-      background: #b3b3b3;
-    	background-color: var(--color-btn-primary-focus) !important;
-        font-family: var(--font-stack-header);
-    	font-style: var(--font-style-header);
-    	font-weight: var(--font-weight-header);
-    	text-transform: uppercase;
-    	letter-spacing: 0.08em;
-    	white-space: normal;
-    	font-size: calc(((var(--font-size-base) - 2) / (var(--font-size-base))) * 1em);
-	}
-  	&:active {
-    	background: var(--color-btn-primary-focus);
-          font-family: var(--font-stack-header);
-    	font-style: var(--font-style-header);
-    	font-weight: var(--font-weight-header);
-    	text-transform: uppercase;
-    	letter-spacing: 0.08em;
-    	white-space: normal;
-    	font-size: calc(((var(--font-size-base) - 2) / (var(--font-size-base))) * 1em);
-	}
-    &:focus {
-    	background: #b3b3b3;
-      font-family: var(--font-stack-header);
-    	font-style: var(--font-style-header);
-    	font-weight: var(--font-weight-header);
-    	text-transform: uppercase;
-    	letter-spacing: 0.08em;
-    	white-space: normal;
-    	font-size: calc(((var(--font-size-base) - 2) / (var(--font-size-base))) * 1em);
-	}
-}
+`.uploadcare--widget__button_type_open {`
+    `background: #3a3a3a;`
+    `color: #fff;`
+    `text-transform: uppercase;`
+    `border-radius: 0;`
+    `padding-left: 5px;`
+    `padding-right: 5px;`
+    `white-space: normal;`
+    `margin-top: 0;`
+    `margin-bottom: 10px;`
+    `min-height: 44px;`
+    `padding: 10px 18px;`
+  	`font-family: var(--font-stack-header);`
+    `font-style: var(--font-style-header);`
+    `font-weight: var(--font-weight-header);`
+    `text-transform: uppercase;`
+    `letter-spacing: 0.08em;`
+    `white-space: normal;`
+    `font-size: calc(((var(--font-size-base) - 2) / (var(--font-size-base))) * 1em);`
+    `cursor: pointer;`
+  	`&:hover {`
+      `background: #b3b3b3;`
+    	`background-color: var(--color-btn-primary-focus) !important;`
+        `font-family: var(--font-stack-header);`
+    	`font-style: var(--font-style-header);`
+    	`font-weight: var(--font-weight-header);`
+    	`text-transform: uppercase;`
+    	`letter-spacing: 0.08em;`
+    	`white-space: normal;`
+    	`font-size: calc(((var(--font-size-base) - 2) / (var(--font-size-base))) * 1em);`
+	`}`
+  	`&:active {`
+    	`background: var(--color-btn-primary-focus);`
+          `font-family: var(--font-stack-header);`
+    	`font-style: var(--font-style-header);`
+    	`font-weight: var(--font-weight-header);`
+    	`text-transform: uppercase;`
+    	`letter-spacing: 0.08em;`
+    	`white-space: normal;`
+    	`font-size: calc(((var(--font-size-base) - 2) / (var(--font-size-base))) * 1em);`
+	`}`
+    `&:focus {`
+    	`background: #b3b3b3;`
+      `font-family: var(--font-stack-header);`
+    	`font-style: var(--font-style-header);`
+    	`font-weight: var(--font-weight-header);`
+    	`text-transform: uppercase;`
+    	`letter-spacing: 0.08em;`
+    	`white-space: normal;`
+    	`font-size: calc(((var(--font-size-base) - 2) / (var(--font-size-base))) * 1em);`
+	`}`
+`}`
 
-.product-single__meta {
-  	.cart-attribute__field {
-      	padding: 0 5px;
-  	}
-  	.product__price {
-     	 padding: 0 5px;
-        font-size: 36px;
-  	}
-  	.product-single__description {
-      	padding: 0 5px;
-        margin: 1em 0 2em;
-	}
-}
+`.product-single__meta {`
+  	`.cart-attribute__field {`
+      	`padding: 0 5px;`
+  	`}`
+  	`.product__price {`
+     	 `padding: 0 5px;`
+        `font-size: 36px;`
+  	`}`
+  	`.product-single__description {`
+      	`padding: 0 5px;`
+        `margin: 1em 0 2em;`
+	`}`
+`}`
 
-.product-single__media {
-  position: relative;
-  .product-featured-media {
-      width: unset !important;
-      right: 0;
-      margin-left: auto;
-      margin-right: auto;
-      top: 50% !important;
-      left: 50% !important;
-      transform: translate(-50%, -50%);
-  }
-}
+`.product-single__media {`
+  `position: relative;`
+  `.product-featured-media {`
+      `width: unset !important;`
+      `right: 0;`
+      `margin-left: auto;`
+      `margin-right: auto;`
+      `top: 50% !important;`
+      `left: 50% !important;`
+      `transform: translate(-50%, -50%);`
+  `}`
+`}`
