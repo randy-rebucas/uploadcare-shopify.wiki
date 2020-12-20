@@ -1,3 +1,5 @@
+## product-template-custom.liquid
+
 <div class="product-template__container page-width"
   id="ProductSection-{{ section.id }}"
   data-section-id="{{ section.id }}"
