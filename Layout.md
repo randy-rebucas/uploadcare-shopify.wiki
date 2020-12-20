@@ -1,6 +1,5 @@
-This line should be added before closing the head tag
 
-theme.liquid
+## theme.liquid
 `
 {% if request.page_type == 'product' %}
   	<script src="https://code.jquery.com/jquery-1.9.1.min.js"></script>
