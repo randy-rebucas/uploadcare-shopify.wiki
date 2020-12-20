@@ -1,14 +1,14 @@
 ## uploadcare-fields.liquid
 
-`<div class="cart-attribute__field uploader-debut">`
-`<!--   data-crop="free, 16:9, 4:3, 5:4, 1:1" -->`
-`<!--   data-image-shrink="1024x1024" -->`
-`<!--   data-tabs="url file facebook" -->`
-`{% assign sliceProductUrl = handleProduct | split: "-" %}`
-`{% assign ratio = sliceProductUrl.last %} `
+<div class="cart-attribute__field uploader-debut">
+<!--   data-crop="free, 16:9, 4:3, 5:4, 1:1" -->
+<!--   data-image-shrink="1024x1024" -->
+<!--   data-tabs="url file facebook" -->
+{% assign sliceProductUrl = handleProduct | split: "-" %}
+{% assign ratio = sliceProductUrl.last %}
 
-`<input id="uploader" type="hidden" data-images-only='true' role="uploadcare-uploader" name="properties[custom image]" value="{{ properties['custom image'] }}">`
-`</div>`
+<input id="uploader" type="hidden" data-images-only='true' role="uploadcare-uploader" name="properties[custom image]" value="{{ properties['custom image'] }}">
+</div>
 
 ## product-price-custom.liquid
 
