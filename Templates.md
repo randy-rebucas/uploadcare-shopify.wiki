@@ -1,4 +1,4 @@
-`{% comment %}
+{% comment %}
   The contents of the product.liquid template can be found in /sections/product-template.liquid
 {% endcomment %}
 
@@ -63,4 +63,3 @@
   ]
 }
 </script>
-`
